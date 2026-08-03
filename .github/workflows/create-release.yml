@@ -32,6 +32,10 @@ jobs:
         name: Create release_info.json file
         run: |
           echo -e "{\"project_name\": \"go2moon\",\"project_owner\": \"shindouj\",\"version\":\"${{ steps.get-go2rtc-version.outputs.release }}\"}" > release_info.json
+      - id: chmod
+        name: add executable flag to executables
+        run: |
+          chmod +x go2rtc_*
       - id: create-release-zip
         name: Create release zip file
         uses: montudor/action-zip@v1
