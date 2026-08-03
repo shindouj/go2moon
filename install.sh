@@ -95,9 +95,8 @@ srtp:
   listen: ":8443"
 
 webrtc:
-  listen: ":8555/tcp"
-  ice_servers:
-    - urls: [ "stun:stun.l.google.com:19302" ]
+  listen: ":8555"
+  ice_servers: []
 EOF
     fi
 }
